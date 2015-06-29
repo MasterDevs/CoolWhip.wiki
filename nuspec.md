@@ -1,3 +1,4 @@
+```xml
     <?xml version="1.0"?>
     <package >
       <metadata>
@@ -15,11 +16,13 @@
         <copyright>Copyright 2015</copyright>
       </metadata>
     </package>
-
+```
 First there is the new nuspec file.  It contains place holders for most of the important values like id, version, title, authors, and owners.  Make sure that that the [corresponding values](https://docs.nuget.org/create/nuspec-reference#user-content-replacement-tokens) are filled out in the AssemblyInfo.cs file.  The main ones to watch out for are `AssemblyDescription `and `AssemblyCompany`.
 
-    [assembly: AssemblyDescription("Project designed purely to test CoolWhip")]
-    [assembly: AssemblyCompany("MasterDevs")]
+```csharp
+[assembly: AssemblyDescription("Project designed purely to test CoolWhip")]
+[assembly: AssemblyCompany("MasterDevs")]
+```
 
 Note that the the `licenseUrl`, `projectUrl`, and `iconUrl `fields in the nuspec are left blank.  These are entirely optional, but you need to remove them if you don't plan on using them.  They are common enough that we leave them in by default. 
 
