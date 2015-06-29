@@ -8,3 +8,5 @@ Now that I've created this amazing tool, I'll want to share it.  To do that I ad
     > Install-Package CoolWhip
 
 Let's take a look at what it adds.
+
+[[Prev | Installing CoolWhip]]              | [[Next | Installing the NuGet Package]]
