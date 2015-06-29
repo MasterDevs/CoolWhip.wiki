@@ -1,1 +1,1 @@
-adf
+Welcome to the CoolWhip wiki!
