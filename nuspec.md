@@ -33,4 +33,4 @@ You can test the nuspec file locally by running the following command.  Make sur
      Successfully created package 'c:\code\CoolWhip.Test\MasterDevs.CoolWhip.Test\MasterDevs.CoolWhip.Test\MasterDevs.CoolWhip.Test.1.0.0.0.nupkg'.
 
 
-[[Prev | Installing the NuGet Package]]     | [[Next | AppVeyor.yml]]
+[[Prev | Installing the NuGet Package]] | [[Next | AppVeyor.yml]]

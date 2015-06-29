@@ -1,2 +1,2 @@
 
-[[Prev | Create an AppVeyor Build]]         | [[Next | nuspec]]
+[[Prev | Create an AppVeyor Build]] | [[Next | nuspec]]

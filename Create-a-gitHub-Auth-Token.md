@@ -8,4 +8,4 @@ GitHub has some easy instructions for creating an auth token.
 
 
 
-[[Prev | AppVeyor.yml]]                     | [[Next | Create NuGet API_KEY]]
+[[Prev | AppVeyor.yml]] | [[Next | Create NuGet API_KEY]]
