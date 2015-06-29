@@ -2,7 +2,8 @@ Since we're going to use CoolWhip to create an AppVeyor build configuration, we'
 
 Next I'll [add a new project](https://ci.appveyor.com/projects/new) and select my CoolWhip.Test repo and press **Add**
  
-Now I have a [CI build setup for my project](https://ci.appveyor.com/project/jquintus/coolwhip-test).
+[[images/appveyor-add-project.png]]
 
+Now I have a [CI build setup for my project](https://ci.appveyor.com/project/jquintus/coolwhip-test).
 
 [[Prev | Installing CoolWhip]] | [[Next | Installing the NuGet Package]]
