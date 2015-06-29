@@ -16,7 +16,7 @@
       </metadata>
     </package>
 
-First there is the new nuspec file.  It complains place holders for most of the important values like id, version, title, authors, and owners.  Make sure that that the corresponding values are filled out in the AssemblyInfo.cs file.  The main ones to watch out for are `AssemblyDescription `and `AssemblyCompany`.
+First there is the new nuspec file.  It complains place holders for most of the important values like id, version, title, authors, and owners.  Make sure that that the [corresponding values](https://docs.nuget.org/create/nuspec-reference#user-content-replacement-tokens) are filled out in the AssemblyInfo.cs file.  The main ones to watch out for are `AssemblyDescription `and `AssemblyCompany`.
 
     [assembly: AssemblyDescription("Project designed purely to test CoolWhip")]
     [assembly: AssemblyCompany("MasterDevs")]
