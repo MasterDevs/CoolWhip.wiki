@@ -1,4 +1,4 @@
-* [[Introducing CoolWhip]]
+* [[Introducing CoolWhip|Home]]
 * [[Installing CoolWhip]]
 	* [[Create an AppVeyor Build]]
 	* [[Installing the NuGet Package]]
