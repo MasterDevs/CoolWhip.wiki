@@ -1,1 +1,1 @@
-[[Prev | Encrytping Data in AppVeyor]] | [[Next | Creating a Release with CoolWhip]]
+[[Prev | Encrypting Data in AppVeyor]] | [[Next | Creating a Release with CoolWhip]]
